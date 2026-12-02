@@ -40,7 +40,7 @@ docs = [
   "mkdocs-material>=9.5",
 ]
 mcp = [
-  "fastmcp>=2,<4",
+  "fastmcp>=4.2,<5",
 ]
 dev = [
   "pytest",

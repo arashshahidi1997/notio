@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed
+- The `mcp` extra needs `fastmcp>=4.2,<5` (was `>=2,<4`), with projio. No code change: `notio.mcp.server` runs on FastMCP 4 unchanged.
+
 ### Deprecated
 - `notio.present` (slide decks): importing it raises a `DeprecationWarning`, and it is removed after the next notio release. Write decks as Quarto reveal.js (`format: revealjs`); in projio the `quarto-talks` skill does this. projio's `present_*` MCP tools are opt-in until the removal.
 
